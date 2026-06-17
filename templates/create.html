@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Create Account</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Create Account</h2>
+
+<form method="POST">
+<input type="text" name="name" placeholder="Customer Name" required>
+
+<select name="type">
+<option>Savings</option>
+<option>Current</option>
+</select>
+
+<input type="number" name="balance" placeholder="Initial Deposit" required>
+
+<button>Create Account</button>
+</form>
+
+</body>
+</html>
